@@ -37,7 +37,9 @@ def main():
     a = torch.rand(shape, device='cuda')
     b = torch.rand(shape, device='cuda')
     c = add(a, b)
-    print(c)
+    print(f'input a: {a}')
+    print(f'\ninput b: {b}')
+    print(f'\na + b = {c}')
 
 if __name__ == '__main__':
     torch.manual_seed(0)
